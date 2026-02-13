@@ -1,0 +1,2 @@
+# -RabbitMQ
+Очереди RabbitMQ
